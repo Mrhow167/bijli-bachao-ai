@@ -1,0 +1,6 @@
+{
+  "name": "Bijli Bachao AI",
+  "description": "Pakistani Electricity Meter Reader, 200-Unit Slab Protection Alarm, WAPDA/K-Electric Bill Predictor & Solar Net Metering Tracker.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
